@@ -1,0 +1,9 @@
+/var/log/queue/queue.log {
+	compress
+	missingok
+	notifempty
+	sharedscripts
+	copytruncate
+	su _queue _queue
+	create 0640 _queue _queue
+}

@@ -1,0 +1,25 @@
+# Example unit for running logrotate-rs from systemd. The packages install
+# it as documentation only. To use it in place of logrotate's own timer:
+#
+#   cp logrotate-rs.service logrotate-rs.timer /etc/systemd/system/
+#   systemctl disable --now logrotate.timer
+#   systemctl enable --now logrotate-rs.timer
+
+[Unit]
+Description=Rotate log files with logrotate-rs
+Documentation=man:logrotate-rs(8) man:logrotate(8)
+RequiresMountsFor=/var/log
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/logrotate-rs /etc/logrotate.conf
+Nice=19
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=full
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+LockPersonality=true

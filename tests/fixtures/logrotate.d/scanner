@@ -1,0 +1,13 @@
+/var/log/scanner/scanner.log {
+     rotate 12
+     weekly
+     compress
+     delaycompress
+     missingok
+     create 640  scanner adm
+     postrotate
+     if [ -d /run/systemd/system ]; then
+         systemctl -q is-active scanner && systemctl kill --signal=SIGHUP scanner || true
+     fi
+     endscript
+     }

@@ -1,0 +1,18 @@
+/var/log/speech/speech.log /var/log/speech/speech-protocol.log {
+  daily
+  compress
+  missingok
+  sharedscripts
+  rotate 7
+  postrotate
+    ! /usr/sbin/invoke-rc.d --quiet speech status > /dev/null || /usr/sbin/invoke-rc.d speech reload >/dev/null
+  endscript
+}
+
+/var/log/speech/debug-a /var/log/speech/debug-b /var/log/speech/debug-c {
+  daily
+  compress
+  missingok
+  sharedscripts
+  rotate 2
+}
