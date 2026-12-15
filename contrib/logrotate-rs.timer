@@ -1,0 +1,13 @@
+# Example timer for logrotate-rs.service; see the comment there.
+
+[Unit]
+Description=Daily log rotation with logrotate-rs
+Documentation=man:logrotate-rs(8)
+
+[Timer]
+OnCalendar=daily
+RandomizedDelaySec=30min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
