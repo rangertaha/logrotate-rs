@@ -1,0 +1,14 @@
+/var/log/broker/broker.log {
+	rotate 7
+	daily
+	compress
+	delaycompress
+	size 100k
+	nocreate
+	missingok
+	postrotate
+		if invoke-rc.d broker status > /dev/null 2>&1; then \
+			invoke-rc.d broker reload > /dev/null 2>&1; \
+		fi;
+	endscript
+}

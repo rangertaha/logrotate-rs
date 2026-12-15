@@ -1,0 +1,18 @@
+/var/log/archive/*.log {
+    weekly 1
+    rotate 8
+    olddir /var/log/archive/old
+    createolddir 0750 root adm
+    dateext
+    dateformat -%Y-%m-%d
+    dateyesterday
+    extension .log
+    compress
+    compresscmd /usr/bin/xz
+    compressoptions -T0 -9
+    maxage 90
+    start 0
+    shred
+    shredcycles 2
+    nomail
+}

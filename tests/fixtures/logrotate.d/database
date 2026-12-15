@@ -1,0 +1,30 @@
+# Database server logs.
+#
+# Comments may appear anywhere a line starts with #.
+
+/var/lib/database/server.log /var/log/database/*.log {
+
+  # skip missing files silently
+  missingok
+
+  notifempty
+  monthly
+  rotate 6
+
+  # rotate early when the log grows past this
+  maxsize 500M
+
+  # but never before it reaches this
+  minsize 50M
+
+  compress
+  delaycompress
+  sharedscripts
+
+  postrotate
+    if test -x /usr/bin/database-admin
+    then
+      /usr/bin/database-admin flush-logs
+    fi
+  endscript
+}

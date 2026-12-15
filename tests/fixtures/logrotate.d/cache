@@ -1,0 +1,8 @@
+/var/log/cache/cache-server*.log {
+        weekly
+        missingok
+        rotate 12
+        compress
+        notifempty
+        delaycompress
+}
