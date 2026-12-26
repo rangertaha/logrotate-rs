@@ -1,14 +1,12 @@
 # logrotate-rs
 
 [![Build](https://github.com/rangertaha/logrotate-rs/actions/workflows/release.yml/badge.svg)](https://github.com/rangertaha/logrotate-rs/actions/workflows/release.yml)
-[![Coverage](https://img.shields.io/endpoint?url=https://rangertaha.github.io/logrotate-rs/coverage.json)](https://rangertaha.github.io/logrotate-rs/)
-[![Release](https://img.shields.io/github/v/release/rangertaha/logrotate-rs)](https://github.com/rangertaha/logrotate-rs/releases/latest)
 [![crates.io](https://img.shields.io/crates/v/logrotate-rs.svg)](https://crates.io/crates/logrotate-rs)
-[![Docs](https://img.shields.io/badge/docs-site-blue.svg)](https://rangertaha.github.io/logrotate-rs/)
+[![Docs](https://img.shields.io/badge/docs-guide-blue.svg)](docs/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Rust 1.88+](https://img.shields.io/badge/rust-1.88%2B-orange.svg)](https://www.rust-lang.org)
 [![Dependencies](https://deps.rs/repo/github/rangertaha/logrotate-rs/status.svg)](https://deps.rs/repo/github/rangertaha/logrotate-rs)
-[![Downloads](https://img.shields.io/github/downloads/rangertaha/logrotate-rs/total)](https://github.com/rangertaha/logrotate-rs/releases)
+[![Downloads](https://img.shields.io/crates/d/logrotate-rs.svg)](https://crates.io/crates/logrotate-rs)
 [![Stars](https://img.shields.io/github/stars/rangertaha/logrotate-rs)](https://github.com/rangertaha/logrotate-rs/stargazers)
 
 A Rust rewrite of logrotate. It rotates, compresses and removes log files.
@@ -47,6 +45,14 @@ systemd timer (see [Compared with logrotate](#compared-with-logrotate)).
 
 ## Installation
 
+From crates.io:
+
+```bash
+cargo install logrotate-rs
+```
+
+There is no GitHub release yet. Until there is one, build the packages below with `make deb rpm` (needs cargo-deb and cargo-generate-rpm).
+
 Download the `.deb`, `.rpm` or tarball for x86_64 or aarch64 from the
 [Releases](https://github.com/rangertaha/logrotate-rs/releases) page. All
 of them hold a static binary, so they install on any distribution release.
@@ -67,12 +73,6 @@ run it. An example systemd service and timer are in
 sudo cp /usr/share/doc/logrotate-rs/examples/logrotate-rs.* /etc/systemd/system/
 sudo systemctl disable --now logrotate.timer     # stop logrotate's own timer
 sudo systemctl enable --now logrotate-rs.timer
-```
-
-From crates.io:
-
-```bash
-cargo install logrotate-rs
 ```
 
 From source:

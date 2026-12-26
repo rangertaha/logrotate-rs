@@ -42,5 +42,5 @@ All notable changes to this project are kept here. The format follows
   binary, a man page, bash, zsh and fish completions and an example
   systemd service and timer. No cron job or timer is installed.
 
-[Unreleased]: https://github.com/rangertaha/logrotate-rs/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/rangertaha/logrotate-rs/releases/tag/v0.1.0
+[Unreleased]: https://github.com/rangertaha/logrotate-rs/commits/main
+[0.1.0]: https://crates.io/crates/logrotate-rs/0.1.0
