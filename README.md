@@ -3,7 +3,7 @@
 [![Build](https://github.com/rangertaha/logrotate-rs/actions/workflows/release.yml/badge.svg)](https://github.com/rangertaha/logrotate-rs/actions/workflows/release.yml)
 [![Release](https://img.shields.io/github/v/release/rangertaha/logrotate-rs)](https://github.com/rangertaha/logrotate-rs/releases/latest)
 [![crates.io](https://img.shields.io/crates/v/logrotate-rs.svg)](https://crates.io/crates/logrotate-rs)
-[![Docs](https://img.shields.io/badge/docs-guide-blue.svg)](docs/)
+[![Docs](https://img.shields.io/badge/docs-guide-blue.svg)](https://rangertaha.github.io/logrotate-rs/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Rust 1.88+](https://img.shields.io/badge/rust-1.88%2B-orange.svg)](https://www.rust-lang.org)
 [![Dependencies](https://deps.rs/repo/github/rangertaha/logrotate-rs/status.svg)](https://deps.rs/repo/github/rangertaha/logrotate-rs)
@@ -236,9 +236,8 @@ Differences:
 ## Documentation
 
 `logrotate-rs -?`, `man logrotate-rs` (installed by the packages) and
-logrotate(8) for the config format. The docs site at
-https://rangertaha.github.io/logrotate-rs/ goes live once Pages publishes
-from a version tag. The library API is documented on
+logrotate(8) for the config format. The docs site is at
+https://rangertaha.github.io/logrotate-rs/. The library API is documented on
 [docs.rs](https://docs.rs/logrotate-rs). See also
 [CONTRIBUTING.md](CONTRIBUTING.md) and the [CHANGELOG](CHANGELOG.md).
 
